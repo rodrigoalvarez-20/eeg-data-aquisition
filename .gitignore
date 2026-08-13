@@ -1,0 +1,9 @@
+data/
+eeg_dataset/
+log.txt
+.venv/
+venv/
+node_modules/
+__pycache__/
+keys/
+static/

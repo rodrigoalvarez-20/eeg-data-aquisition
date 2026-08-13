@@ -1,0 +1,3 @@
+[submodule "cykit"]
+	path = cykit
+	url = git@github.com:CymatiCorp/CyKit.git

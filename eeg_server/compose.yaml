@@ -1,0 +1,14 @@
+services:
+    eeg_storage:
+        image: mongo:jammy
+        container_name: eeg_data_storage
+        ports:
+            - 27017:27017
+        mem_limit: "2gb"
+        mem_reservation: "1gb"
+        volumes:
+            - eeg_data_mongo:/data/db
+        #network_mode: host
+volumes:
+    eeg_data_mongo:
+        external: true

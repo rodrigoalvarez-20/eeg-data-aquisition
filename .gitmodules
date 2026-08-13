@@ -1,0 +1,6 @@
+[submodule "auto_cykit_openvibe"]
+	path = auto_cykit_openvibe
+	url = git@github.com:rodrigoalvarez-20/AutomatizadorCyKITOpenVibeServer_Designer.git
+[submodule "eeg_client"]
+	path = eeg_client
+	url = git@github.com:rodrigoalvarez-20/eeg-client.git
